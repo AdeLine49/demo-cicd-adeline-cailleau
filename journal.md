@@ -1,7 +1,15 @@
 ## TP 07
 
 | Run | Heure | Durée | Lien du run |
-| ------- | ----- | ----- | ----------- |
-| prévu | 11:15 | 1m30s |   https://github.com/AdeLine49/demo-cicd-adeline-cailleau         |
-| 1er run |   10:48    |   45s    | https://github.com/AdeLine49/demo-cicd-adeline-cailleau            |
-| 2e run |       |       |  https://github.com/AdeLine49/demo-cicd-adeline-cailleau           |
+| ------- |-------|------| ----------- |
+| prévu | 11:15 | 40 s |   https://github.com/AdeLine49/demo-cicd-adeline-cailleau/actions/runs/49768777679        |
+| 1er run | 10:53 | 25s  | https://github.com/AdeLine49/demo-cicd-adeline-cailleau/actions/runs/49768777679            |
+| 2e run | 10:57 | 24 s |  https://github.com/AdeLine49/demo-cicd-adeline-cailleau/actions/runs/49768777679           |
+
+
+- **1er run :** `
+- **2e run :** `Cache restored from key: setup-java-Linux-x64-maven-d487742443d557c93d7fb93a80484cbf4450c57ce808688bc68ea41629cddc6f'
+- **Cause :** Le second run est plus rapide car les dépendances Maven ont été restaurées depuis le cache créé lors du premier run au lieu d'être téléchargées.
+
+### Étape 3 — Matrice
+- **Prédiction :** Seule la branche `build (25)` compilera, la branche `build (21)` va échouer car un compilateur Java 21 ne peut pas cibler la version 25.
