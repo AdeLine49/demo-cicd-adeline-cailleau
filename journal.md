@@ -1,10 +1,11 @@
 ## TP 07
 
-| Run | Heure | Durée | Lien du run |
-| ------- |-------|------| ----------- |
-| prévu | 11:15 | 40 s |   https://github.com/AdeLine49/demo-cicd-adeline-cailleau/actions/runs/49768777679        |
-| 1er run | 10:53 | 25s  | https://github.com/AdeLine49/demo-cicd-adeline-cailleau/actions/runs/49768777679            |
-| 2e run | 10:57 | 24 s |  https://github.com/AdeLine49/demo-cicd-adeline-cailleau/actions/runs/49768777679           |
+| Run     | Heure | Durée | Lien du run |
+|---------|-------|-------| ----------- |
+| prévu   | 11:15 | 40 s  |   https://github.com/AdeLine49/demo-cicd-adeline-cailleau/actions/runs/49768777679        |
+| 1er run | 10:53 | 25s   | https://github.com/AdeLine49/demo-cicd-adeline-cailleau/actions/runs/49768777679            |
+| 2e run  | 10:57 | 24 s  |  https://github.com/AdeLine49/demo-cicd-adeline-cailleau/actions/runs/49768777679           |
+| 3e run  | 11:20 | 26 s  |  https://github.com/AdeLine49/demo-cicd-adeline-cailleau/actions/runs/49768777679           |
 
 
 - **1er run :** `
@@ -13,3 +14,6 @@
 
 ### Étape 3 — Matrice
 - **Prédiction :** Seule la branche `build (25)` compilera, la branche `build (21)` va échouer car un compilateur Java 21 ne peut pas cibler la version 25.
+
+- **Erreur exacte :** `atal error compiling: error: release version 25 not supported `
+- **Cause :** Le JDK 21 ne connaît pas le bytecode de Java 25, et `fail-fast: false` a permis à `build (25)` de terminer malgré cet échec.
