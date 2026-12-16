@@ -19,3 +19,5 @@
 - **Cause :** Le JDK 21 ne connaît pas le bytecode de Java 25, et `fail-fast: false` a permis à `build (25)` de terminer malgré cet échec.
 
 4e run : modif a été effectué, j'ai mis 21 à la place de 25, retour à la normale.
+
+- **Prédiction (Étape 4) :** Le job sera vert (avec un avertissement) et le run ne contiendra aucun artifact.
