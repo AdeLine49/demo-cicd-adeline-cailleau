@@ -1,12 +1,12 @@
 ## TP 07
 
-| Run     | Heure | Durée | Lien du run |
-|---------|-------|-------| ----------- |
-| prévu   | 11:15 | 40 s  |   https://github.com/AdeLine49/demo-cicd-adeline-cailleau/actions/runs/49768777679        |
-| 1er run | 10:53 | 25s   | https://github.com/AdeLine49/demo-cicd-adeline-cailleau/actions/runs/49768777679            |
-| 2e run  | 10:57 | 24 s  |  https://github.com/AdeLine49/demo-cicd-adeline-cailleau/actions/runs/49768777679           |
-| 3e run  | 11:20 | 26 s  |  https://github.com/AdeLine49/demo-cicd-adeline-cailleau/actions/runs/49768777679           |
-
+| Run     | Heure | Durée | Lien du run                                                                      |
+|---------|-------|-------|----------------------------------------------------------------------------------|
+| prévu   | 11:15 | 40 s  | https://github.com/AdeLine49/demo-cicd-adeline-cailleau/actions/runs/49768777679 |
+| 1er run | 10:53 | 25s   | https://github.com/AdeLine49/demo-cicd-adeline-cailleau/actions/runs/49768777679 |
+| 2e run  | 10:57 | 24 s  | https://github.com/AdeLine49/demo-cicd-adeline-cailleau/actions/runs/49768777679 |
+| 3e run  | 11:20 | 26 s  | https://github.com/AdeLine49/demo-cicd-adeline-cailleau/actions/runs/49768777679 |
+| 4e run  | 11:22 | 21s   |                                                                                  |
 
 - **1er run :** `
 - **2e run :** `Cache restored from key: setup-java-Linux-x64-maven-d487742443d557c93d7fb93a80484cbf4450c57ce808688bc68ea41629cddc6f'
@@ -17,3 +17,5 @@
 
 - **Erreur exacte :** `atal error compiling: error: release version 25 not supported `
 - **Cause :** Le JDK 21 ne connaît pas le bytecode de Java 25, et `fail-fast: false` a permis à `build (25)` de terminer malgré cet échec.
+
+4e run : modif a été effectué, j'ai mis 21 à la place de 25, retour à la normale.
