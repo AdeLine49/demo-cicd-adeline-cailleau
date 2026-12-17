@@ -38,3 +38,8 @@ Test artifact absent
     - `Version` : 84 % d'instructions couvertes (66 % des branches).
     - `nextPatch()`, `nextMinor()`, `nextMajor()`, `toString()` : 100 %.
     - Seuil de 80 % dépassé : le build passe au vert (`BUILD SUCCESS`).
+
+
+### TP 08 — Étape 6 (Ruleset)
+- **Verdict du log (JaCoCo) :** `[WARNING] Rule violated for class org.sebsy.cicd.Version: instructions covered ratio is 0.75, but expected minimum is 0.80`
+- **Zone de fusion de la PR :** `All checks have failed / 2 failing checks` — `CI / build (21) (pull_request)` (**Required**) et `CI / build (25) (pull_request)` (**Required**). Le bouton `Merge pull request` est grisé et bloqué.
