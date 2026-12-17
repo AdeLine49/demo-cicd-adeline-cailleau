@@ -28,5 +28,13 @@ Test artifact absent
 - **Ligne affichée :** `Warning: No files were found with the provided path: dossier-inexistant/. No artifacts will be uploaded.`
 - **Cause :** Par défaut, `upload-artifact` émet un simple avertissement sans faire échouer le job lorsqu'aucun fichier n'est trouvé.
 
- TP 8 - Tests, TDD & quality gate
- 
+### TP 08 — Étape 3 (JaCoCo)
+- **Prédiction :** Le build risque de ne pas passer (ou d'avoir un manque de couverture) car la méthode `nextPatch()` n'est appelée par aucun test.
+
+- **Verdict JaCoCo :** `[WARNING] Rule violated for class org.sebsy.cicd.Version: instructions covered ratio is 0.75, but expected minimum is 0.80`
+- **Écart :** La prédiction était juste : le build a bien échoué à 75 % car la méthode `nextPatch()` n'était pas testée.
+
+- **Rapport JaCoCo après ajout du test `nextPatch()` :**
+    - `Version` : 84 % d'instructions couvertes (66 % des branches).
+    - `nextPatch()`, `nextMinor()`, `nextMajor()`, `toString()` : 100 %.
+    - Seuil de 80 % dépassé : le build passe au vert (`BUILD SUCCESS`).
