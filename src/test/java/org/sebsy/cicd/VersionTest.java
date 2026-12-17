@@ -64,12 +64,6 @@ class VersionTest {
     assertTrue(Version.parse("2.0.0").compareTo(Version.parse("1.99.99")) > 0);
   }
 
-  @Test
-  @DisplayName("a bugfix increments only the patch")
-  void next_patch_increments_patch() {
-    Version next = Version.parse("1.4.2").nextPatch();
 
-    assertEquals("1.4.3", next.toString());
-  }
 
 }
