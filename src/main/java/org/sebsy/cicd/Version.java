@@ -57,4 +57,8 @@ public record Version(int major, int minor, int patch) implements Comparable<Ver
   public String toString() {
     return major + "." + minor + "." + patch;
   }
+
+  public Version nextMajor() {
+    return new Version(major + 1, 0, 0);
+  }
 }

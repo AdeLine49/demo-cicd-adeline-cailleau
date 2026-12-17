@@ -1,13 +1,13 @@
 ## TP 07
 
-| Run     | Heure | Durée | Lien du run                                                                      |
-|---------|-------|-------|----------------------------------------------------------------------------------|
-| prévu   | 11:15 | 40 s  | https://github.com/AdeLine49/demo-cicd-adeline-cailleau/actions/runs/49768777679 |
-| 1er run | 10:53 | 25s   | https://github.com/AdeLine49/demo-cicd-adeline-cailleau/actions/runs/49768777679 |
-| 2e run  | 10:57 | 24 s  | https://github.com/AdeLine49/demo-cicd-adeline-cailleau/actions/runs/49768777679 |
-| 3e run  | 11:20 | 26 s  | https://github.com/AdeLine49/demo-cicd-adeline-cailleau/actions/runs/49768777679 |
-| 4e run  | 11:22 | 21s   |                                                                                  |
-| 5e run  | 11:53 | 21s   |
+| Run     | Heure | Durée | Lien du run                                                                       |
+|---------|-------|-------|-----------------------------------------------------------------------------------|
+| prévu   | 11:15 | 40 s  | https://github.com/AdeLine49/demo-cicd-adeline-cailleau/actions/runs/49768777679  |
+| 1er run | 10:53 | 25s   | https://github.com/AdeLine49/demo-cicd-adeline-cailleau/actions/runs/49768777679  |
+| 2e run  | 10:57 | 24 s  | https://github.com/AdeLine49/demo-cicd-adeline-cailleau/actions/runs/49768777679  |
+| 4e run  | 11:22 | 21s   | https://github.com/AdeLine49/demo-cicd-adeline-cailleau/actions/runs/49768777679  |                                                                              |
+| 5e run  | 11:53 | 21s   | https://github.com/AdeLine49/demo-cicd-adeline-cailleau/actions/runs/49768777679  |
+| 6e run  | 11:56 | 20s   | https://github.com/AdeLine49/demo-cicd-adeline-cailleau/actions/runs/49768777679  |                                                                                |
 
 - **1er run :** `
 - **2e run :** `Cache restored from key: setup-java-Linux-x64-maven-d487742443d557c93d7fb93a80484cbf4450c57ce808688bc68ea41629cddc6f'
@@ -27,3 +27,6 @@ Test artifact absent
 
 - **Ligne affichée :** `Warning: No files were found with the provided path: dossier-inexistant/. No artifacts will be uploaded.`
 - **Cause :** Par défaut, `upload-artifact` émet un simple avertissement sans faire échouer le job lorsqu'aucun fichier n'est trouvé.
+
+ TP 8 - Tests, TDD & quality gate
+ 
