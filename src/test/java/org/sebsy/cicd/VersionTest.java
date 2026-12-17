@@ -69,7 +69,7 @@ class VersionTest {
   void next_patch_increments_patch() {
     Version next = Version.parse("1.4.2").nextPatch();
 
-    assertEquals("9.9.9", next.toString());
+    assertEquals("1.4.3", next.toString());
   }
 
 }
