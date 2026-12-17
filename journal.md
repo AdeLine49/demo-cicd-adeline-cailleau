@@ -38,3 +38,10 @@ Test artifact absent
     - `Version` : 84 % d'instructions couvertes (66 % des branches).
     - `nextPatch()`, `nextMinor()`, `nextMajor()`, `toString()` : 100 %.
     - Seuil de 80 % dépassé : le build passe au vert (`BUILD SUCCESS`).
+
+### TP 08 — Étape 4 (SpotBugs)
+- **Run en échec (build 21) :** https://github.com/AdeLine49/demo-cicd-adeline-cailleau/actions/runs/50068216901/job/154356483665?pr=1#annotation:4:1193
+- **Erreur SpotBugs :** `[ERROR] Low: Comparison of String objects using == or != in org.sebsy.cicd.Version.toString() [org.sebsy.cicd.Version] At Version.java:[line 65] ES_COMPARING_STRINGS_WITH_EQ`
+- **Explication :** SpotBugs reproche de comparer deux `String` avec `==`, ce qui teste si ce sont les mêmes objets en mémoire au lieu de comparer leur texte ; il faut utiliser `.equals()`.
+
+
