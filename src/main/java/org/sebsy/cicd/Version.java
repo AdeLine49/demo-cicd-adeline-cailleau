@@ -52,10 +52,20 @@ public record Version(int major, int minor, int patch) implements Comparable<Ver
     int n = Integer.compare(minor, other.minor);
     return n != 0 ? n : Integer.compare(patch, other.patch);
   }
+  /**
+   @Override
+public String toString() {
+    return major + "." + minor + "." + patch;
+  }
+   */
 
   @Override
   public String toString() {
-    return major + "." + minor + "." + patch;
+    String result = major + "." + minor + "." + patch;
+    if (result == "0.0.0") {
+      return result;
+    }
+    return result;
   }
 
   public Version nextMajor() {
